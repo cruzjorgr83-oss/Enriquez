@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerFit Gym</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74') center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;    
+}
+
+header h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkred;
+}
+
+/* NAV */
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* CARDS */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1c1c1c;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* PLANES */
+.plan {
+    background: #222;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>POWERFIT GYM</h1>
+    <p>Convierte tu esfuerzo en resultados</p>
+    <button class="btn" onclick="inscribirse()">Inscribirse</button>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Planes</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section>
+    <h2>Servicios</h2>
+    <div class="container">
+        <div class="card">
+            <h3>💪 Pesas</h3>
+            <p>Entrena fuerza con equipo profesional.</p>
+        </div>
+        <div class="card">
+            <h3>🏃 Cardio</h3>
+            <p>Quema grasa y mejora tu resistencia.</p>
+        </div>
+        <div class="card">
+            <h3>🧑‍🏫 Coach</h3>
+            <p>Entrenadores que te guían paso a paso.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Planes</h2>
+    <div class="plan">Mensual<br><strong>$500 MXN</strong></div>
+    <div class="plan">Trimestral<br><strong>$1300 MXN</strong></div>
+    <div class="plan">Anual<br><strong>$4500 MXN</strong></div>
+</section>
+
+<section>
+    <h2>Contacto</h2>
+    <p>📞 55 1234 5678</p>
+    <p>📧 powerfit@gym.com</p>
+</section>
+
+<footer>
+    <p>© 2026 PowerFit Gym</p>
+</footer>
+
+<script>
+function inscribirse() {
+    alert("¡Gracias por interesarte! Pronto nos pondremos en contacto contigo 💪");
+}
+</script>
+
+</body>
+</html>
